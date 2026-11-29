@@ -14,7 +14,7 @@
 
 header{
     background-color: #1F2937;
-    padding: 16px 32px;
+    padding: 16px 0;
     display: flex;
     justify-content: space-around;
 }
@@ -27,7 +27,6 @@ header{
 header ul{
     list-style: none;
     font-size: 18px;
-    margin-left: 16px;
     Color: #F9FAF8;
     display: flex;
     gap: 20px;
@@ -42,16 +41,21 @@ header a{
 
 
 .hero{
-    padding: 32px;
     background-color: #1F2937;
-    Font-size: 24px;
+    padding: 120px 0;
     Color: #F9FAF8;
     display: flex;
-    justify-content: center;
-    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
 }
 
-
+.txt{
+    width: 450px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    flex-wrap: wrap;
+}
 
 .mtxt{
     Font-size: 48px;
@@ -59,7 +63,6 @@ header a{
     font-Weight: 900;
     display: flex;
     flex-wrap: wrap;
-    margin-bottom: 8px;
 }
 
 .stxt{
@@ -67,15 +70,20 @@ header a{
     Color: #E5E7EB;
     display: flex;
     flex-wrap: wrap;   
-    margin-bottom: 8px; 
 }
 
-button{
+.txt button{
+    width: 100px;
     color: #F9FAF8;
     background-color: #3882F6;
-    padding: 10px 20px;
+    padding: 12px 24px;
     border-radius: 10px;
-    margin-bottom: 8px;
+    border: none;
+}
+
+button a{
+    text-decoration: none;
+    color: inherit;
 }
 
 .img{
@@ -84,8 +92,8 @@ button{
     font-size: 18px;
     padding: 16px;
     margin: 8px;
-    width: 440px;
-    height: 220px;
+    width: 500px;
+    height: 200px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -93,12 +101,13 @@ button{
 
 
 .info{
-    padding: 16px;
+    padding: 32px;
     margin: 32px;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
     align-items: center;
-    gap: 18px;
+    gap: 32px;
 }
 
 .info h1{
@@ -109,19 +118,25 @@ button{
 
 .info-cards{
     display: flex;
-    justify-content: center;
+    justify-content: space-around;
+    gap: 48px;
 }
 
 .cards{
+    width: 150px;    
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
+    text-align: center;
+    gap: 8px;
 }
+
 .card{
     border: solid 3px #3882F6;
-    width: 120px;
-    height: 120px;
+    width: 150px;
+    height: 150px;
     border-radius: 10px;
+
 }
 
 .quote{
@@ -138,5 +153,5 @@ footer{
     Color: #F9FAF8;
     padding: 16px;
     display: flex;
-    justify-content: space-around;   
+    justify-content: center;   
 }
