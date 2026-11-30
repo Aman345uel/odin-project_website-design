@@ -107,7 +107,7 @@ button a{
     flex-direction: column;
     justify-content: space-between;
     align-items: center;
-    gap: 32px;
+    gap: 48px;
 }
 
 .info h1{
@@ -118,8 +118,8 @@ button a{
 
 .info-cards{
     display: flex;
-    justify-content: space-around;
-    gap: 48px;
+    justify-content: center;
+    gap: 32px;
 }
 
 .cards{
@@ -140,12 +140,55 @@ button a{
 }
 
 .quote{
+    padding: 120px 500px;
+    margin: 16px 0;
     Background-color: #E5E7EB;
     Font-size: 36px;
     Color: #1F2937;
     font-Weight: 300;
     Font-style: italic;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
 }
+
+.quote .right{
+    display: flex;
+    justify-content: flex-end;
+    font-weight: bolder;
+}
+
+
+.parent-call{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.call{
+    color: #F9FAF8;
+    background-color: #3882F6;
+    width: 800px;
+    padding: 40px 100px;
+    margin: 100px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 24px;
+}
+
+.call button{
+    color: #F9FAF8;
+    padding: 0 32px;
+    height: 32px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    border: solid 2px #F9FAF8;
+}
+
+
+
 
 
 footer{
